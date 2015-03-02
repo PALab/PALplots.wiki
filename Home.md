@@ -1,1 +1,1 @@
-PALplots is a visualization and analysis module for data acquired with PLACE automation (https://github.com/PALab/PLACE/).  
+PALplots is a visualization and analysis module for data acquired with PLACE automation (https://github.com/PALab/PLACE/).  The package is designed for seemless transition from automation to post-processing using compatible, open-source software.
